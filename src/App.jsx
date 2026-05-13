@@ -1,9 +1,13 @@
 import React from 'react'
+import Navbar from './components/ui/Navbar';
 
 const App = () => {
   return (
     <div>
-      <h2 className='text-2xl'>HomePage</h2>
+      <h2 className='text-2xl'>
+        <Navbar/>
+        HomePage
+      </h2>
     </div>
   );
 }
